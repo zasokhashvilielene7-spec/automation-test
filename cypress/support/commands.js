@@ -39,3 +39,20 @@ Cypress.Commands.add('login', (email, password) => {
   cy.get('[data-qa="login-password"]').type(password);
   cy.get('[data-qa="login-button"]').click();
 });
+
+
+Cypress.Commands.add('storeLogin', (loginname, password) => {
+  cy.visit('https://automationteststore.com/index.php?rt=account/login');
+  cy.get('#loginFrm_loginname').clear().type(loginname);
+  cy.get('#loginFrm_password').clear().type(password, { log: false });
+  cy.get('#loginFrm button[type="submit"]').click();
+});
+
+
+Cypress.Commands.add('storeLogin2', (loginname, password) => {
+  cy.visit('https://automationteststore.com/index.php?rt=account/login');
+  cy.get('#loginFrm_loginname').should('be.visible').clear().type(loginname.trim());
+  cy.get('#loginFrm_password').should('be.visible').clear().type(password, { log: false });
+  cy.get('#loginFrm button[type="submit"]').click();
+  cy.url().should('include', 'rt=account/account');
+});
