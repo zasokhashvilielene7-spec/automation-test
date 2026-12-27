@@ -1,0 +1,37 @@
+{
+    "validuser": {
+        "name": "Elene Test",
+        "email": "elene.test@example.com",
+        "password": "Password123!",
+        "title": "Mrs",
+        "birthday": "9",
+        "birthmonth": "December",
+        "birthyear": "2003",
+        "firstname": "Elene",
+        "lastname": "Giorgobiani",
+        "company": "Test Company",  
+        "address1": "tamarashvili street 12",
+        "address2": "floor 2",
+        "country": "Canada",
+        "state": "Ontario",
+        "city": "Toronto",
+        "zipcode": "0101",  
+        "mobileNumber": "5551234567"
+},
+    "invaliduser": {
+        "name": "not_existing_user12345",
+        "email": "not_existing_user12345@example.com",
+        "password": "InvalidPassword123!"
+    },
+"loginUser":{
+    "name": "Mia",
+    "email": "Mia.login2@example.com",
+    "password": "Password123!"
+},
+ "invalidLoginUser":{
+    "name": "wrong.mia@ex",
+    "email": "wrong.mia@example.com",
+    "password": "WrongPassword123!"
+ }
+}
+
